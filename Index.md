@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Missing Number](./LeetCode/missing-number) - *Easy*
 - [Move Zeroes](./LeetCode/move-zeroes) - *Easy*
 - [Rotate Array](./LeetCode/rotate-array) - *Medium*
 
